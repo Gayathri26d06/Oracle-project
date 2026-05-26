@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a0f;
+  color: #e0e0e0;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glowing button effect */
+.glow-btn {
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+.glow-btn:hover {
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.7);
+  transform: translateY(-2px);
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0, 212, 255, 0.2) !important;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Pulse animation for icons */
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Neon text */
+.neon-text {
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+/* Input focus glow */
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #00d4ff !important;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: #00d4ff; border-radius: 3px; }
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  h1 { font-size: 28px !important; }
+  h2 { font-size: 20px !important; }
+  nav { flex-direction: column !important; gap: 12px !important; }
+  nav div { flex-wrap: wrap !important; gap: 10px !important; }
+}
+/* Force dark background on all pages */
+#root {
+  background-color: #0a0a0f;
+  min-height: 100vh;
+}
+
+/* Fix browser autofill light background on inputs */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #0d1117 inset !important;
+  -webkit-text-fill-color: white !important;
+  border-color: rgba(0,212,255,0.3) !important;
+}
+/* Fix Chrome autofill white background */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #0d1117 inset !important;
+  -webkit-text-fill-color: white !important;
+  caret-color: white !important;
+}
+
+input:-webkit-autofill:hover {
+  -webkit-box-shadow: 0 0 0px 1000px #0d1117 inset !important;
+  -webkit-text-fill-color: white !important;
+}
+
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #0d1117 inset !important;
+  -webkit-text-fill-color: white !important;
+}
+
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0px 1000px #0d1117 inset !important;
+  -webkit-text-fill-color: white !important;
+}
